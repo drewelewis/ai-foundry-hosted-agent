@@ -1,0 +1,20 @@
+# Environment files (contain secrets/endpoints)
+.env
+
+# azd environment state
+.azure/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Compiled Bicep output
+infra/*.json
+!infra/main.parameters.json
+!infra/abbreviations.json
+!infra/supported-regions.json
+
+# AI Toolkit deployment artifacts
+infra/ai_toolkit_deployment_log.txt
+infra/preflight-*.bicepparam

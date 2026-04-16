@@ -1,0 +1,30 @@
+{
+  "_comment": "Regions that support Foundry hosted agents (Responses API). Keep in sync with the @allowed() list in main.bicep. See: https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/hosted-agents#region-availability",
+  "regions": [
+    { "name": "australiaeast",      "displayName": "Australia East" },
+    { "name": "brazilsouth",        "displayName": "Brazil South" },
+    { "name": "canadacentral",      "displayName": "Canada Central" },
+    { "name": "canadaeast",         "displayName": "Canada East" },
+    { "name": "eastus",             "displayName": "East US" },
+    { "name": "eastus2",            "displayName": "East US 2" },
+    { "name": "francecentral",      "displayName": "France Central" },
+    { "name": "germanywestcentral", "displayName": "Germany West Central" },
+    { "name": "italynorth",         "displayName": "Italy North" },
+    { "name": "japaneast",          "displayName": "Japan East" },
+    { "name": "koreacentral",       "displayName": "Korea Central" },
+    { "name": "northcentralus",     "displayName": "North Central US" },
+    { "name": "norwayeast",         "displayName": "Norway East" },
+    { "name": "polandcentral",      "displayName": "Poland Central" },
+    { "name": "southafricanorth",   "displayName": "South Africa North" },
+    { "name": "southcentralus",     "displayName": "South Central US" },
+    { "name": "southeastasia",      "displayName": "Southeast Asia" },
+    { "name": "southindia",         "displayName": "South India" },
+    { "name": "spaincentral",       "displayName": "Spain Central" },
+    { "name": "swedencentral",      "displayName": "Sweden Central" },
+    { "name": "switzerlandnorth",   "displayName": "Switzerland North" },
+    { "name": "uaenorth",           "displayName": "UAE North" },
+    { "name": "uksouth",            "displayName": "UK South" },
+    { "name": "westus",             "displayName": "West US" },
+    { "name": "westus3",            "displayName": "West US 3" }
+  ]
+}

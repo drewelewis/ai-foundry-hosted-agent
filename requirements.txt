@@ -1,0 +1,4 @@
+azure-ai-agentserver-agentframework==1.0.0b16
+debugpy==1.8.20
+# Agent development CLI tool (preview)
+agent-dev-cli==0.0.1b260316

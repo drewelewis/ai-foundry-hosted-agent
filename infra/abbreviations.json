@@ -1,0 +1,5 @@
+{
+  "resourceGroup": "rg-",
+  "cognitiveServicesAccount": "ai-",
+  "containerRegistryRegistry": "acr"
+}
